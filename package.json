@@ -1,0 +1,41 @@
+{
+  "name": "ladies-night-2-wind",
+  "displayName": "Ladies Night 2 Wind",
+  "description": "Dark editor theme ported from IntelliJ Ladies Night 2-Wind (.icls). Java semantic highlighting, pink accents.",
+  "version": "1.0.0",
+  "publisher": "wind",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "java",
+    "intellij",
+    "ladies night"
+  ],
+  "galleryBanner": {
+    "color": "#21282d",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USER/ladies-night-2-wind-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USER/ladies-night-2-wind-theme/issues"
+  },
+  "homepage": "https://github.com/YOUR_USER/ladies-night-2-wind-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ladies Night 2 Wind",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ladies-night-2-wind-color-theme.json"
+      }
+    ]
+  }
+}
